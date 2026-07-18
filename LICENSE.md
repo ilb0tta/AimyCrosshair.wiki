@@ -1,7 +1,7 @@
 # License & Terms of Use
 Last Updated: July 18, 2026
 
-This resource pack is licensed under All Rights Reserved (ARR). This work is entirely owned by ilb0tta. You are granted permission to download and use this pack solely for personal gameplay, provided it is downloaded from official sources published by the author (e.g., Modrinth).
+This resource pack is licensed under All Rights Reserved (ARR). This work is entirely owned by ilb0tta. You are granted permission to download and use this pack solely for personal gameplay, provided it is downloaded from official sources published by the author (e.g. Modrinth).
 
 ## Permitted Uses
 * Using the pack in your personal game.
