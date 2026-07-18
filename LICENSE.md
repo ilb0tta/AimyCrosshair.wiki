@@ -13,12 +13,12 @@ Any other use without explicit written permission from ilb0tta is strictly prohi
 * Modifying the pack and sharing the modified version publicly.
 * Selling, monetizing, or commercializing any part of this work.
 * Using assets (textures, code, icons) from this pack in other projects.
-* Including this pack in a modpack without prior written consent.
+* Including this pack in a modpack.
 
 By downloading and using this resource pack, you agree to these terms and any future updates to this license.
 
 ## Contact & Support
-If you have any questions, requests for modpack permissions, or doubts, please open a discussion here:
+If you have any questions or doubts, please open a discussion here:
 * GitHub: https://github.com/ilb0tta/AimyCrosshair/discussions
 
 ## Copyright & Credits
